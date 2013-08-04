@@ -1,10 +1,4 @@
-## 概要
-
-ぱっと見た感じはふつうのMinecraft、しかしプレイすればするほど既存のMinecraftと大きく異なる振る舞いをすることを体感することになる、それがmcsakura。
-
-この世界にopはおらず、witherを倒した者が自動的にopに昇格するという伝説が民衆によって信じられている。
-
-## 特徴
+## Digest of mckokoro bukkit plugin
 
 * (独自の)実績解除機構
     * 初期状態では行動が大きく制限される。詳しくは[[実績解除]]を参照のこと。
@@ -37,4 +31,8 @@
 
 ## lingrと密結合
 
-lingrのmcujm部屋を参照のこと。
+Refer lingr room mcujm <http://lingr.com/room/mcujm>
+
+## For developpers
+
+This bukkit plugin is written in Ruby. You are expected to use JRuby 1.7.3 or newer.
