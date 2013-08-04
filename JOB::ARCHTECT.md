@@ -1,9 +1,10 @@
-* fill
+* Filling
     * put a pair of tripwires to 2 same blocks in different locations in same area either horizontally or vertically
     * it'll automatically fill the area with the block, with consuming your items of same type (also with same type but different kind, such as birth tree wood as jungle wood
     * when it will, it'll only place blocks on non-solid blocks such as air or water.
-
-## example
+* Climbing Walls
+    * TBD
+## Example of Fill
 
     ■□□
     □□□
