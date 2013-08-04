@@ -1,9 +1,14 @@
 ## ARCHER
 
-### 暫定仕様
-* 弓矢がよく飛ぶ
-* 威力もちょっと上がる
-* 弓の耐久消費量が減る
-* クラフト時に弓矢の生産量が上昇する
+### Specialities
 
-* 素手・剣などの攻撃力がちょっぴり減る
+* Arrows go fast (i.e. don't fall down easily)
+* Slightly more powerful arrows to short (i.e. gives bigger damage to enemies)
+* Saves bow durability consumption a little bit
+    * (not implemented yet)
+* More arrow productions in crafting (1 tuple of flint, stick, and feather produces 6 arrows instead of 4)
+    * (not implemented yet)
+
+### Cons
+
+* Less damages to give by punch or sword a little bit (you are expected to shoot arrows instead)
