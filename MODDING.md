@@ -29,6 +29,10 @@ githubにpushすると変更は自動的にpullされ、かつ以下のファイ
 
 ### Entity関連
 
+* 絵画はEntity（ブロックと思われがち）。経験値オーブや発射された弓矢などもEntity。自由落下中のブロックもEntity。MinecartもEntity。
 * 座標を指定して直接Entityを得る方法はない
     * 座標からチャンクを取得し、チャンク内のEntity一覧を取得する方法が効率的
     * `Location#getChunk`と`Chunk#getEntities`で`min_by`で`Location#distance`の一番小さいやつを取得
+* 任意のentityは任意のentityに乗れる
+    * Minecart on プレイヤーとか可能
+    * 連続して乗ることが可能（i.e. 匠on匠on匠on匠on匠on匠on匠on匠on匠on匠on匠）
