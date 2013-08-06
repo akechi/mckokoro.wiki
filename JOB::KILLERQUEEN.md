@@ -1,5 +1,7 @@
 ## KILLERQUEEN
 
+(development maintainer: @supermomonga)
+
 ### 暫定仕様
 * 火薬を持った状態で左クリックすることにより、一定距離内の対象を爆破することができる
 * 対象の種類はブロックもしくはMOB
