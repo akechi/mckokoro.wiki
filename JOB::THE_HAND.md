@@ -1,5 +1,7 @@
 ## THE HAND
 
+(development maintainer: @supermomonga)
+
 ### 暫定仕様
 * 左クリックすることにより、一定距離内の空間を削り取ることができる
     * MOBを殴った場合、MOBが消滅する
