@@ -1,5 +1,7 @@
 ## ARCHER
 
+(development maintainer: @ujm)
+
 ### Specialities
 
 * Arrows go fast (i.e. don't fall down easily)
