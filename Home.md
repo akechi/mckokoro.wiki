@@ -29,6 +29,12 @@
 * 鶏は自然に卵を産まない
     * (TODO: 卵を生み出させる条件どうしよ)
 
+## minor, but handy features
+
+* fast ladder
+   * look up when you climb up ladder; it'll accelerate a lot
+   * ditto in going down
+
 ## lingrと密結合
 
 Refer lingr room mcujm <http://lingr.com/room/mcujm>
