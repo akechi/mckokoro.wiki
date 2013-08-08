@@ -26,6 +26,10 @@
     * 羊毛ゲットにはハサミ必須
 * 鶏は自然に卵を産まない
     * (TODO: 卵を生み出させる条件どうしよ)
+* Earthwork machine
+    * put Squid eggs in dispenser, and dispense it
+    * it spawns a special squid-look machine. Right click it to activate excavation!
+    * as long as it digs, it recovers its own energy
 
 ## minor, but handy features
 
