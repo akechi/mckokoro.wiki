@@ -18,7 +18,7 @@
 * ウィザー倒すととりあえず目標クリア。そのプレイヤは自動的にopになる
 * ゾンビを倒してもゾンビ肉は得られないが、かわりにtorchを得られる
 * 雑草の種を土に使うと芝生になる
-* パンは小麦合成ではなく小麦を焼く
+* Don't just mix wheats to make bread; bake it. 
     * ![](http://cache.gyazo.com/9b3966b851cf6c9d46390fbbe499626e.png)
 * 原木破壊には斧必須 (ただし斧があれば連鎖的破壊可能)
 * 木の葉破壊でときどき枝ゲット
@@ -34,6 +34,7 @@
     * Look at map you have in your hand. Sit down. Now you are at the centre of the map!
     * You have to look very down and trigger teleport by sitting down.
     * Animals (including players) nearby you also teleport at the same time! (Creeper or Zombies aren't animals)
+* Use clock to change daytime/nighttime. The clock may get broken sometimes.
 
 ## minor, but handy features
 
