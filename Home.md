@@ -39,6 +39,7 @@
     * You have to look very down and trigger teleport by sitting down.
     * Animals (including players) nearby you also teleport at the same time! (Creeper or Zombies aren't animals)
 * Use clock to change daytime/nighttime. The clock may get broken sometimes.
+* If a trapdoor is closed and you are on it, you'll jump a lot when the door opens.
 
 ## minor, but handy features
 
