@@ -40,6 +40,10 @@
     * Animals (including players) nearby you also teleport at the same time! (Creeper or Zombies aren't animals)
 * Use clock to change daytime/nighttime. The clock may get broken sometimes.
 * If a trapdoor is closed and you are on it, you'll jump a lot when the door opens.
+* You can create a diamond from with high-pressure and high-temperature
+    * fall down to a [coal block](http://www.minecraftwiki.net/wiki/Block_of_Coal) from very high (over 20 blocks)
+    * the coal block has to be surrounded by lava horizontally
+    * it doesn't always succeeds
 
 ## minor, but handy features
 
