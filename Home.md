@@ -44,6 +44,8 @@
     * fall down to a [coal block](http://www.minecraftwiki.net/wiki/Block_of_Coal) from very high (over 20 blocks)
     * the coal block has to be surrounded by lava horizontally
     * it doesn't always succeeds
+* recipe
+    * 2 torches -> 1 coal
 
 ## minor, but handy features
 
