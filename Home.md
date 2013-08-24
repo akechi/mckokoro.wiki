@@ -26,6 +26,8 @@
 * 原木破壊には斧必須 (ただし斧があれば上方向連鎖的破壊可能)
     * Sit down if you don't want to chain the break
 * 木の葉破壊でときどき枝ゲット
+* falling down to grass doesn't give you damage
+* falling down to leaves gives you almost no damage, and you go down into leave if it was fast enough
 * 羊殺しても羊毛ゲットできない、かわりに糸ゲット。
     * 羊毛ゲットにはハサミ必須
 * 鶏は自然に卵を産まない
