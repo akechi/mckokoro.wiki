@@ -3,23 +3,64 @@ This page describes you how to run craftbukkit and mckokoro as your local server
 
 ## Setup craftbukkit
 
+Setting up craftbukkit is very 簡単.
+
+### Environment setup
+
+* Windows user
+    * Clean up HDD and install Gentoo
+* Mac OS X user
+    * ok
+* Linux user
+    * ok
+
 
 ### Download bukkit.jar
 
-First, you need to download and setup craftbukkit.
-Le's google `craftbukkit`, and download latest recommended build, as bukkit.jar
+```
+mkdir bukkit
+cd ./bukkit
+wget http://cbukk.it/craftbukkit.jar
+```
 
 ### Create a startup script
 
-nya-n
+```
+touch ./run.sh
+chmod +x ./run.sh
+vim ./run.sh
+```
+
+Write down following lines.
+
+```
+#!/bin/bash
+cd "$( dirname "$0" )"
+java -Xmx1024M -jar craftbukkit.jar -o true
+```
+
+then, do `:wq`.
+
 
 ## Setup mckokoro
 
-### Download
+Setting up mckokoro is そこそこ簡単.
+
+### Clone repository
+
+`git clone` is 便利
 
 ### Uberjar
 
-### anya-
+leiningen is 便利
+
+### Setup
 
 ## Run and connect to the your local server
 
+```
+cd /path/to/bukkit
+./run.sh
+```
+
+`localhost:25565` is 便利
