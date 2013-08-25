@@ -49,6 +49,12 @@
 * recipe
     * 2 torches -> 1 coal
 
+## nether
+
+* Ghast, Magma Cube, and Zombie Pigman usually spawned no matter what the light level was, but in mckokoro, they spawn only if the light level is less than or equal to 7.
+* sword guard (blocking) blocks all damages from Zombie Pigman, but it doesn't return to them.
+* Zombie Pigman guards arrow damages completely.
+
 ## minor, but handy features
 
 * fast ladder
