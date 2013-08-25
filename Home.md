@@ -20,6 +20,8 @@
 * ウィザー倒すととりあえず目標クリア。そのプレイヤは自動的にopになる
 * ゾンビを倒してもゾンビ肉は得られないが、かわりにtorchを得られる
     * Baby zombies drop much better ones
+* PigZombie drops usuall items and glowstone dust and golden apple
+    * but doesn't drop zombie flesh
 * 雑草の種を土に使うと芝生になる
 * Don't just mix wheats to make bread; bake it. 
     * ![](http://cache.gyazo.com/9b3966b851cf6c9d46390fbbe499626e.png)
