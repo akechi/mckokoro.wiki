@@ -46,7 +46,7 @@
 * If a trapdoor is closed and you are on it, you'll jump a lot when the door opens.
 * You can create a diamond from with high-pressure and high-temperature
     * fall down to a [coal block](http://www.minecraftwiki.net/wiki/Block_of_Coal) from very high (over 20 blocks)
-    * the coal block has to be surrounded by lava horizontally
+    * the coal block has to be surrounded by 6 or more lava horizontally
     * it doesn't always succeeds
 * recipe
     * 2 torches -> 1 coal
