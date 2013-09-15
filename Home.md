@@ -34,6 +34,8 @@
     * 羊毛ゲットにはハサミ必須
 * 鶏は自然に卵を産まない
     * (TODO: 卵を生み出させる条件どうしよ)
+* server side texture is available
+    * made by [TukushiGamo](https://twitter.com/nico_tukushi)
 * Earthwork machine
     * put Squid eggs in dispenser, and dispense it
     * it spawns a special squid-look machine. Right click it to activate excavation!
