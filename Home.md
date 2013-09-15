@@ -38,6 +38,7 @@
     * put Squid eggs in dispenser, and dispense it
     * it spawns a special squid-look machine. Right click it to activate excavation!
     * as long as it digs, it recovers its own energy
+    * ![uni](http://cache.gyazo.com/d860f8362e5eed6d67a235af200f87c3.png)
 * Teleport with using Map
     * Look at map you have in your hand. Sit down. Now you are at the centre of the map!
     * You have to look very down and trigger teleport by sitting down.
