@@ -42,8 +42,11 @@ Write down following lines.
 cd "$( dirname "$0" )"
 java -Xmx1024M -jar craftbukkit.jar -o true
 ```
-
 then, do `:wq`.
+
+or just wget following gist.
+
+`wget https://gist.github.com/supermomonga/7113116/raw/run.sh`
 
 
 ## Setup mckokoro
