@@ -46,7 +46,10 @@ then, do `:wq`.
 
 or just wget following gist.
 
-`wget https://gist.github.com/supermomonga/7113116/raw/run.sh`
+```
+wget https://gist.github.com/supermomonga/7113116/raw/run.sh
+chmod +x ./run.sh
+```
 
 
 ## Setup mckokoro
