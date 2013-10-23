@@ -2,6 +2,8 @@ This page describes you how to run craftbukkit and mckokoro as your local server
 
 ## Environment setup
 
+### Setup OS
+
 * Windows user
     * Clean up HDD and install Gentoo
 * Mac OS X user
@@ -13,7 +15,12 @@ This page describes you how to run craftbukkit and mckokoro as your local server
 
 * Mac OS X user
     * `brew install leiningen`
+* Linux user
+    * Use your package manager.
 
+### Install Minecraft
+
+Go to the mojang website, and download Minecraft client.
 
 ## Setup craftbukkit
 
