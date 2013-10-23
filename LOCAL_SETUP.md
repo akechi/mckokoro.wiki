@@ -81,7 +81,7 @@ lein uberjar
 
 `./mckokoro/target/mckokoro-1.0.0-SNAPSHOT.jar` and `./mckokoro/target/mckokoro-1.0.0-SNAPSHOT-standalone.jar` will be created.
 
-### Setup
+### Setup jar
 
 Craete `plugins` folder and move jar to there.
 
@@ -91,16 +91,40 @@ mkdir plugins
 cp ./mckokoro/target/mckokoro-1.0.0-SNAPSHOT-standalone.jar ./plugins/mckokoro.jar
 ```
 
+### Setup configuration file
+
+Copy the default config file to your plugins folder.
+```
+cd /path/to/bukkit/
+mkdir ./plugins/mckokoro
+cp ./mckokoro/src/plugin.yml ./plugins/mckokoro/config.yml
+```
+
+Then, write a path of `main.rb` of mckokoro git directory.
+
+```
+vim ./plugins/mckokoro/config.yml
+```
+
+```
+path:
+  ruby:
+    script: "file:///path/to/bukkit/mckokoro/app/main.rb"
+```
+
+`:wq!`!
+
+
 ## Run and connect to the your local server
 
-## Run craftbukkit server
+### Run craftbukkit server
 
 ```
 cd /path/to/bukkit
 ./run.sh
 ```
 
-## Connect to server
+### Connect to server
 
 Craftbukkit will run with `25565` port by default.
 
