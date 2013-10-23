@@ -1,11 +1,6 @@
 This page describes you how to run craftbukkit and mckokoro as your local server.
 
-
-## Setup craftbukkit
-
-Setting up craftbukkit is very 簡単.
-
-### Environment setup
+## Environment setup
 
 * Windows user
     * Clean up HDD and install Gentoo
@@ -14,6 +9,15 @@ Setting up craftbukkit is very 簡単.
 * Linux user
     * ok
 
+### Install leiningen
+
+* Mac OS X user
+    * `brew install leiningen`
+
+
+## Setup craftbukkit
+
+Setting up craftbukkit is very 簡単.
 
 ### Download bukkit.jar
 
