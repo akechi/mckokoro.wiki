@@ -24,7 +24,7 @@ Setting up craftbukkit is very 簡単.
 ```
 mkdir bukkit
 cd ./bukkit
-wget http://cbukk.it/craftbukkit.jar
+wget http://cbukk.it/craftbukkit-dev.jar -O craftbukkit.jar
 ```
 
 ### Create a startup script
@@ -58,19 +58,47 @@ Setting up mckokoro is そこそこ簡単.
 
 ### Clone repository
 
-`git clone` is 便利
+```
+cd /path/to/bukkit/
+git clone git@github.com:akechi/mckokoro.git
+```
 
 ### Uberjar
 
 leiningen is 便利
 
+```
+cd ./mckokoro
+lein uberjar
+```
+
+`./mckokoro/target/mckokoro-1.0.0-SNAPSHOT.jar` and `./mckokoro/target/mckokoro-1.0.0-SNAPSHOT-standalone.jar` will be created.
+
 ### Setup
 
+Craete `plugins` folder and move jar to there.
+
+```
+cd /path/to/bukkit/
+mkdir plugins
+cp ./mckokoro/target/mckokoro-1.0.0-SNAPSHOT-standalone.jar ./plugins/mckokoro.jar
+```
+
 ## Run and connect to the your local server
+
+## Run craftbukkit server
 
 ```
 cd /path/to/bukkit
 ./run.sh
 ```
 
-`localhost:25565` is 便利
+## Connect to server
+
+Craftbukkit will run with `25565` port by default.
+
+Start the Minecraft client and just connect to multiserver `localhost:25565`.
+
+## Done!
+
+Wow! Now you can play Minecraft with `mckokoro` in your local server!
