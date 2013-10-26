@@ -73,7 +73,7 @@ git clone git@github.com:akechi/mckokoro.git
 ### Get dependency libraries
 
 ```
-$ cd app
+$ cd /path/to/bukkit/mckokoro/app
 $ bundle --path .
 ```
 
@@ -82,7 +82,7 @@ $ bundle --path .
 leiningen is very 便利
 
 ```
-cd ./mckokoro
+cd /path/to/bukkit/mckokoro
 lein uberjar
 ```
 
