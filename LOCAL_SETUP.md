@@ -73,6 +73,7 @@ git clone git@github.com:akechi/mckokoro.git
 ### Get dependency libraries
 
 ```
+$ cd app
 $ bundle --path .
 ```
 
