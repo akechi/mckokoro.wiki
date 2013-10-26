@@ -73,8 +73,8 @@ git clone git@github.com:akechi/mckokoro.git
 ### Get dependency libraries
 
 ```
-$ cd /path/to/bukkit/mckokoro/app
-$ bundle --path .
+cd /path/to/bukkit/mckokoro/app
+bundle --path .
 ```
 
 ### Uberjar
