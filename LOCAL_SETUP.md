@@ -61,7 +61,7 @@ chmod +x ./run.sh
 
 ## Setup mckokoro
 
-Setting up mckokoro is そこそこ簡単.
+Setting up mckokoro is socko socko kang tang.
 
 ### Clone repository
 
@@ -70,9 +70,15 @@ cd /path/to/bukkit/
 git clone git@github.com:akechi/mckokoro.git
 ```
 
+### Get dependency libraries
+
+```
+$ bundle --path .
+```
+
 ### Uberjar
 
-leiningen is 便利
+leiningen is very 便利
 
 ```
 cd ./mckokoro
@@ -83,7 +89,7 @@ lein uberjar
 
 ### Setup jar
 
-Craete `plugins` folder and move jar to there.
+Create `plugins` folder and move jar to there.
 
 ```
 cd /path/to/bukkit/
