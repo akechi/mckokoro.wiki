@@ -1,6 +1,6 @@
 ## 死神
 
-![命を刈り奪る](https://dl.dropboxusercontent.com/u/330501/Swiftdrop/495b2731.jpg)
+![495b2731](https://cloud.githubusercontent.com/assets/377137/5642965/87553644-9695-11e4-9883-26604790206d.jpg)
 
 ## 概要
 
